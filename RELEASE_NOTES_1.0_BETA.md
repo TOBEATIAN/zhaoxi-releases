@@ -39,9 +39,9 @@ GitHub 发布标签使用 `v1.0.0-beta.1` 表示未签名 Beta 渠道；不要�
 
 | 文件 | 大小 | SHA-256 |
 |---|---:|---|
-| `朝夕_1.0_Beta_x64-setup_unsigned.exe` | 302,098,235 字节 | `5D7BC6C164415D95AF08FBEDE1865B25EC224E338702C88C9067A11081B363DC` |
-| `朝夕_1.0_Beta_portable_unsigned.zip` | 5,005,723 字节 | `649781F73E2F40537FACE54724EDDF45B7FFF880F20BEDAD603FC9887FC1C465` |
-| `朝夕_1.0_Beta_LICENSES.zip` | 304,543 字节 | `3309E30C0D7C87391CA619739D0C0565938D7CECD04890FF471A01F313F4B58B` |
+| `Zhaoxi_1.0_Beta_x64-setup_unsigned.exe` | 302,098,235 字节 | `5D7BC6C164415D95AF08FBEDE1865B25EC224E338702C88C9067A11081B363DC` |
+| `Zhaoxi_1.0_Beta_portable_unsigned.zip` | 5,005,717 字节 | `6795BC73802BB33181CA74941A1EF1ED6811764AFA96CD79FC14D8529EEDE150` |
+| `Zhaoxi_1.0_Beta_LICENSES.zip` | 304,543 字节 | `3309E30C0D7C87391CA619739D0C0565938D7CECD04890FF471A01F313F4B58B` |
 
 发布时同时提供 `SHA256SUMS.txt`。许可证 ZIP 单独收集双语 EULA、第三方声明、完整包清单和
 `LICENSES/` 原文，便于离线审阅。请只从本仓库 Releases 下载，不要使用第三方镜像、网盘或
@@ -60,7 +60,7 @@ GitHub 发布标签使用 `v1.0.0-beta.1` 表示未签名 Beta 渠道；不要�
 ## 校验
 
 ```powershell
-Get-FileHash -Algorithm SHA256 '.\朝夕_1.0_Beta_x64-setup_unsigned.exe'
+Get-FileHash -Algorithm SHA256 '.\Zhaoxi_1.0_Beta_x64-setup_unsigned.exe'
 ```
 
 结果应与 `SHA256SUMS.txt` 完全一致。不要仅凭文件名或界面外观判断是否为官方版本。

@@ -24,8 +24,8 @@ and verify `SHA256SUMS.txt`.
 
 Download the latest Beta from this repository's **Releases** page:
 
-- `朝夕_1.0_Beta_x64-setup_unsigned.exe`: per-user installer with the WebView2 offline runtime;
-- `朝夕_1.0_Beta_portable_unsigned.zip`: portable package without PDB files;
+- `Zhaoxi_1.0_Beta_x64-setup_unsigned.exe`: per-user installer with the WebView2 offline runtime;
+- `Zhaoxi_1.0_Beta_portable_unsigned.zip`: portable package without PDB files;
 - `SHA256SUMS.txt`: SHA-256 checksums for the release assets.
 
 Do not download from third-party cloud drives, chat attachments, repackaging sites, or unofficial

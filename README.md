@@ -22,8 +22,8 @@ SmartScreen 提示。请只从本仓库的 Releases 页面下载，并核对 `SH
 
 请从本仓库的 **Releases** 页面下载最新 Beta：
 
-- `朝夕_1.0_Beta_x64-setup_unsigned.exe`：当前用户安装器，内置 WebView2 离线运行时；
-- `朝夕_1.0_Beta_portable_unsigned.zip`：无 PDB 的便携包；
+- `Zhaoxi_1.0_Beta_x64-setup_unsigned.exe`：当前用户安装器，内置 WebView2 离线运行时；
+- `Zhaoxi_1.0_Beta_portable_unsigned.zip`：无 PDB 的便携包；
 - `SHA256SUMS.txt`：Release 资产的 SHA-256 校验值。
 
 不要从第三方网盘、群文件、重打包站点或非官方镜像下载。安装或升级前请先导出 JSON 并保留

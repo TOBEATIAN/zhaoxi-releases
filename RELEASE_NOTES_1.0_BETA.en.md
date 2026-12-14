@@ -41,9 +41,9 @@ Beta channel. Do not mistake the in-app version for a stable release.
 
 | File | Size | SHA-256 |
 |---|---:|---|
-| `朝夕_1.0_Beta_x64-setup_unsigned.exe` | 302,098,235 bytes | `5D7BC6C164415D95AF08FBEDE1865B25EC224E338702C88C9067A11081B363DC` |
-| `朝夕_1.0_Beta_portable_unsigned.zip` | 5,005,723 bytes | `649781F73E2F40537FACE54724EDDF45B7FFF880F20BEDAD603FC9887FC1C465` |
-| `朝夕_1.0_Beta_LICENSES.zip` | 304,543 bytes | `3309E30C0D7C87391CA619739D0C0565938D7CECD04890FF471A01F313F4B58B` |
+| `Zhaoxi_1.0_Beta_x64-setup_unsigned.exe` | 302,098,235 bytes | `5D7BC6C164415D95AF08FBEDE1865B25EC224E338702C88C9067A11081B363DC` |
+| `Zhaoxi_1.0_Beta_portable_unsigned.zip` | 5,005,717 bytes | `6795BC73802BB33181CA74941A1EF1ED6811764AFA96CD79FC14D8529EEDE150` |
+| `Zhaoxi_1.0_Beta_LICENSES.zip` | 304,543 bytes | `3309E30C0D7C87391CA619739D0C0565938D7CECD04890FF471A01F313F4B58B` |
 
 `SHA256SUMS.txt` is provided with the release. The license ZIP collects the bilingual EULA,
 third-party notices, complete package inventory, and original texts under `LICENSES/` for offline
@@ -64,7 +64,7 @@ third-party inventory, and license texts under `LICENSES/`.
 ## Verification
 
 ```powershell
-Get-FileHash -Algorithm SHA256 '.\朝夕_1.0_Beta_x64-setup_unsigned.exe'
+Get-FileHash -Algorithm SHA256 '.\Zhaoxi_1.0_Beta_x64-setup_unsigned.exe'
 ```
 
 The result must exactly match `SHA256SUMS.txt`. Do not judge authenticity from a filename or the
