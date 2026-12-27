@@ -1,7 +1,7 @@
 # Zhaoxi Software License
 
-Version: 1.0 Beta (application version `1.0.0`)  
-Effective date: December 14, 2026  
+Version: 1.1 Beta (application version `1.1.0-dev.12`)
+Effective date: December 27, 2026
 Copyright owner and publisher: TOBEATIAN ("Publisher", "we", or "us")
 
 Please read this License before using Zhaoxi. By downloading, installing, running, or using the
@@ -24,7 +24,7 @@ non-commercial purposes.
 
 ## 3. Beta status and price
 
-The current 1.0 Beta is provided free of charge during its testing phase. Beta releases may
+The current 1.1 Beta is provided free of charge during its testing phase. Beta releases may
 contain defects, incomplete features, data-compatibility changes, or unsigned installers. The
 Publisher does not promise that the software will remain free or that maintenance, updates, or
 technical support will be provided for any fixed period.

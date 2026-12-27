@@ -1,11 +1,11 @@
-# Zhaoxi 1.0 Beta Known Limitations
+# Zhaoxi 1.1 Beta Known Limitations
 
-Version: 1.0 Beta (application version `1.0.0`)  
-Updated: December 14, 2026
+Version: 1.1 Beta (application version `1.1.0-dev.12`)
+Updated: December 27, 2026
 
 ## Release status
 
-- This is an unsigned 1.0 Beta prerelease, not a stable release.
+- This is an unsigned 1.1 Beta prerelease, not a stable release.
 - The installer is not signed with Windows Authenticode. Windows may display an "Unknown
   publisher" warning or a SmartScreen prompt.
 - Updates are installed by manual download. There is no production HTTPS automatic update, no
@@ -17,7 +17,7 @@ Updated: December 14, 2026
 
 - Windows 10/11 x64 is the currently supported platform.
 - No accounts, cloud sync, collaboration, mobile app, or cross-device recovery.
-- No built-in AI, BYOK, AI chat, AI field patches, or autofill.
+- AI can misread context, numbers and task references. Verify suggestions before saving.
 - Review attachments, audio evidence, and image evidence are not implemented.
 - The interface is available only in Simplified Chinese and English.
 
@@ -37,7 +37,7 @@ Updated: December 14, 2026
   snapshot cannot be created.
 - Legacy data may contain historical AI fields. Version 1.0 preserves them for compatibility but
   does not enable related features.
-- Cross-device use, collaboration, and cloud recovery are outside 1.0.
+- Cross-device use, collaboration, and cloud recovery are outside 1.1.
 
 ## Verification boundaries
 

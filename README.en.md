@@ -10,22 +10,22 @@ later evidence.
 
 ## Current release status
 
-- Channel: **1.0 Beta, unsigned prerelease**
-- In-app version: `1.0.0`
+- Channel: **1.1 Beta, unsigned prerelease**
+- In-app version: `1.1.0-dev.12`
 - Data contract: schema v3
 - Platform: Windows 10/11 x64
 - Status: beta testing and feedback, not a signed stable release
 
-The 1.0 Beta installer is not signed with Windows Authenticode. Windows may show an "Unknown
+The 1.1 Beta installer is not signed with Windows Authenticode. Windows may show an "Unknown
 publisher" warning or a SmartScreen prompt. Download only from this repository's Releases page
 and verify `SHA256SUMS.txt`.
 
 ## Download
 
-Download the latest Beta from this repository's **Releases** page:
+[Download 1.1 Beta](https://github.com/TOBEATIAN/zhaoxi-releases/releases/tag/v1.1.0-beta.1) · [Release notes](RELEASE_NOTES_1.1_BETA.en.md)
 
-- `Zhaoxi_1.0_Beta_x64-setup_unsigned.exe`: per-user installer with the WebView2 offline runtime;
-- `Zhaoxi_1.0_Beta_portable_unsigned.zip`: portable package without PDB files;
+- `Zhaoxi_1.1_Beta_x64-setup_unsigned.exe`: per-user installer with the WebView2 offline runtime;
+- `Zhaoxi_1.1_Beta_portable_unsigned.zip`: portable package without PDB files;
 - `SHA256SUMS.txt`: SHA-256 checksums for the release assets.
 
 Do not download from third-party cloud drives, chat attachments, repackaging sites, or unofficial
@@ -42,12 +42,9 @@ mirrors. Export a JSON backup and keep an independent-drive backup before instal
 - Locally generated Markdown review packs for a single review, weekly report, or period report;
 - Simplified Chinese and English interface.
 
-## About AI
+## Optional AI
 
-Zhaoxi 1.0 has no built-in AI, API keys, AI chat, or automatic field filling, and sends no requests
-to model providers. You may explicitly export a selected range as a local Markdown review pack.
-The app never sends or uploads that file; whether to give it to an external AI service is entirely
-your choice.
+AI is optional. Local capture needs no key. To use AI, choose a provider and model in Settings, then check the selected material before sending. The provider receives authorized content and may charge you. Review the draft and verify each task before confirming.
 
 ## Data and privacy
 
@@ -58,7 +55,7 @@ them.
 
 ## License summary
 
-Zhaoxi 1.0 Beta is currently provided free of charge for personal, non-commercial use only.
+Zhaoxi 1.1 Beta is currently provided free of charge for personal, non-commercial use only.
 Commercial use is not permitted during this Beta. You may not redistribute, sell, mirror, pass on,
 or publish the installer, binaries, or modified versions to third parties. The
 [Software License](LICENSE.en.md) controls.
@@ -70,6 +67,7 @@ or publish the installer, binaries, or modified versions to third parties. The
 - [User Guide](USER_GUIDE.en.md) / [用户指南](USER_GUIDE.md)
 - [Known Limitations](KNOWN_LIMITATIONS.en.md) / [已知限制](KNOWN_LIMITATIONS.md)
 - [Security Policy](SECURITY.en.md) / [安全问题报告](SECURITY.md)
+- [1.1 Beta Release Notes](RELEASE_NOTES_1.1_BETA.en.md) / [发布说明](RELEASE_NOTES_1.1_BETA.md)
 - [1.0 Beta Release Notes](RELEASE_NOTES_1.0_BETA.en.md) / [发布说明](RELEASE_NOTES_1.0_BETA.md)
 - [Third-Party Notices](THIRD_PARTY_NOTICES.en.md) / [第三方组件声明](THIRD_PARTY_NOTICES.md)
 - [Complete third-party package inventory](THIRD_PARTY_PACKAGES.md) (291 packages; license texts in `LICENSES/`)

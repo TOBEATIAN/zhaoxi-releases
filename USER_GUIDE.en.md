@@ -1,7 +1,7 @@
-# Zhaoxi 1.0 Beta User Guide
+# Zhaoxi 1.1 Beta User Guide
 
-Version: 1.0 Beta (application version `1.0.0`)  
-Updated: December 14, 2026
+Version: 1.1 Beta (application version `1.1.0-dev.12`)
+Updated: December 27, 2026
 
 ## 1. Purpose
 
@@ -16,13 +16,12 @@ investment, security, or other professional advice.
 ## 2. Before you begin
 
 - Windows 10/11 x64 is supported. The installer includes the WebView2 offline runtime.
-- This is an unsigned 1.0 Beta. Windows may show an "Unknown publisher" warning or SmartScreen.
+- This is an unsigned 1.1 Beta. Windows may show an "Unknown publisher" warning or SmartScreen.
   Download only from the official GitHub Releases page and verify the SHA-256 checksum.
 - Data remains on your computer by default and is not uploaded to a cloud.
 - Without independent backups or manual exports, storage failure or cleanup of application data may
   cause irreversible loss.
-- Version 1.0 has no built-in AI. External AI review packs are Markdown files generated locally and
-  are never uploaded automatically.
+- AI is optional. Local capture needs no key. To use AI, choose a provider and model in Settings, then check the selected material before sending. The provider receives authorized content and may charge you. Review the draft and verify each task before confirming.
 - The Beta is currently free for personal, non-commercial use only. Commercial use and redistribution
   are not permitted. See the Software License.
 
@@ -89,7 +88,7 @@ Weekly and period reports can be exported as Markdown from their pages.
 
 ## 8. Export for external AI
 
-Zhaoxi 1.0 has no built-in AI, provider keys, AI chat, or autofill. For external review, explicitly
+For external review, explicitly
 export a Markdown file:
 
 - **Settings → Data & Backup → Download AI review guide**: a generic prompt with no user data.
@@ -178,6 +177,6 @@ backup. Keep a recoverable JSON file before reinstalling.
 
 - No accounts, cloud sync, mobile app, collaboration, or cross-device recovery.
 - Review attachments, audio, and image uploads are not implemented.
-- Version 1.0 has no built-in AI, MCP, or cross-agent integration.
+- Review AI suggestions before saving.
 - This Beta is unsigned; automatic updates and automatic rollback are not enabled.
 - Automated testing and internal acceptance do not replace real use. Beta issues may still exist.

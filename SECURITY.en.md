@@ -2,7 +2,7 @@
 
 ## Supported version
 
-The current 1.0 Beta (application version `1.0.0`, unsigned prerelease). Earlier experimental
+The current 1.1 Beta (application version `1.1.0-dev.12`, unsigned prerelease). Earlier experimental
 versions are not supported.
 
 ## Private reporting

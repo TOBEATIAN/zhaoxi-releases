@@ -9,21 +9,21 @@
 
 ## 当前发布状态
 
-- 渠道：**1.0 Beta，未签名预发布版**
-- 应用内版本：`1.0.0`
+- 渠道：**1.1 Beta，未签名预发布版**
+- 应用内版本：`1.1.0-dev.12`
 - 数据契约：schema v3
 - 平台：Windows 10/11 x64
 - 状态：测试与反馈阶段，不是已签名的稳定正式版
 
-1.0 Beta 安装器未使用 Windows Authenticode 签名，Windows 可能显示“未知发布者”或
+1.1 Beta 安装器未使用 Windows Authenticode 签名，Windows 可能显示“未知发布者”或
 SmartScreen 提示。请只从本仓库的 Releases 页面下载，并核对 `SHA256SUMS.txt`。
 
 ## 下载
 
-请从本仓库的 **Releases** 页面下载最新 Beta：
+[下载 1.1 测试版](https://github.com/TOBEATIAN/zhaoxi-releases/releases/tag/v1.1.0-beta.1) · [新版发布说明](RELEASE_NOTES_1.1_BETA.md)
 
-- `Zhaoxi_1.0_Beta_x64-setup_unsigned.exe`：当前用户安装器，内置 WebView2 离线运行时；
-- `Zhaoxi_1.0_Beta_portable_unsigned.zip`：无 PDB 的便携包；
+- `Zhaoxi_1.1_Beta_x64-setup_unsigned.exe`：当前用户安装器，内置 WebView2 离线运行时；
+- `Zhaoxi_1.1_Beta_portable_unsigned.zip`：无 PDB 的便携包；
 - `SHA256SUMS.txt`：Release 资产的 SHA-256 校验值。
 
 不要从第三方网盘、群文件、重打包站点或非官方镜像下载。安装或升级前请先导出 JSON 并保留
@@ -40,11 +40,9 @@ SmartScreen 提示。请只从本仓库的 Releases 页面下载，并核对 `SH
 - 单次复盘、周望与周期报告的本地 Markdown 审查包；
 - 简体中文与 English 界面。
 
-## 关于 AI
+## 可选 AI 复盘
 
-朝夕 1.0 不包含内置 AI、API Key、AI 对话或自动字段回填，也不会向模型供应商发送请求。
-应用可以把用户主动选择的范围导出为本地 Markdown 审查包；文件不会自动发送或上传，是否交给
-外部 AI 服务完全由用户决定。
+AI 功能可选。本机记录无需密钥。使用时在设置中选择服务商和模型，发送前核对地址与资料范围。获准内容会发送给所选服务商，可能产生费用。完成复盘前请核对草稿及每条行动。
 
 ## 数据与隐私
 
@@ -53,7 +51,7 @@ SmartScreen 提示。请只从本仓库的 Releases 页面下载，并核对 `SH
 
 ## 许可摘要
 
-朝夕 1.0 Beta 暂免费提供，仅授权个人、非商业目的使用。当前不授权商业使用，也不允许向
+朝夕 1.1 Beta 暂免费提供，仅授权个人、非商业目的使用。当前不授权商业使用，也不允许向
 第三方再分发、出售、镜像、转交或发布安装器、二进制或修改版。完整条款以
 [软件许可协议](LICENSE.md)为准。
 
@@ -64,6 +62,7 @@ SmartScreen 提示。请只从本仓库的 Releases 页面下载，并核对 `SH
 - [用户指南](USER_GUIDE.md) / [User Guide (English)](USER_GUIDE.en.md)
 - [已知限制](KNOWN_LIMITATIONS.md) / [Known Limitations (English)](KNOWN_LIMITATIONS.en.md)
 - [安全问题报告](SECURITY.md) / [Security Policy (English)](SECURITY.en.md)
+- [1.1 Beta 发布说明](RELEASE_NOTES_1.1_BETA.md) / [Release Notes (English)](RELEASE_NOTES_1.1_BETA.en.md)
 - [1.0 Beta 发布说明](RELEASE_NOTES_1.0_BETA.md) / [Release Notes (English)](RELEASE_NOTES_1.0_BETA.en.md)
 - [第三方组件声明](THIRD_PARTY_NOTICES.md) / [Third-Party Notices (English)](THIRD_PARTY_NOTICES.en.md)
 - [第三方组件完整清单](THIRD_PARTY_PACKAGES.md)（291 个包，许可证正文见 `LICENSES/`）

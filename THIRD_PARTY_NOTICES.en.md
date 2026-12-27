@@ -1,7 +1,7 @@
-# Zhaoxi 1.0 Beta Third-Party Notices
+# Zhaoxi 1.1 Beta Third-Party Notices
 
-Generated: 2026-12-14  
-Product: Zhaoxi 1.0 Beta (application version `1.0.0`, Windows x64)
+Generated: 2026-12-14
+Product: Zhaoxi 1.1 Beta (application version `1.1.0-dev.12`, Windows x64)
 
 This software includes third-party open-source components. Each component remains governed by its own license. The Zhaoxi Software License does not alter rights granted by third-party component licenses. This notice and `LICENSES/` provide attribution and license texts.
 

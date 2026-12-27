@@ -1,13 +1,11 @@
 # Zhaoxi Privacy Notice
 
-Version: 1.0 Beta (application version `1.0.0`)  
-Updated: December 14, 2026
+Version: 1.1 Beta (application version `1.1.0-dev.12`)
+Updated: December 27, 2026
 
 ## Local-first
 
-Zhaoxi stores reviews, captures, actions, rules, period goals, snapshots, settings, and diagnostic
-information on your computer. Version 1.0 has no account, cloud sync, or automatic upload, and it
-does not include built-in AI, BYOK keys, AI chat, or AI autofill.
+Records, tasks, settings and drafts are stored locally by default. There is no account or automatic cloud sync.
 
 ## Where data is stored
 
@@ -20,15 +18,9 @@ does not include built-in AI, BYOK keys, AI chat, or AI autofill.
 
 ## Network
 
-The core review, action, look-back, weekly, long-range, rules, backup, and export features in 1.0
-do not send user data. The application contains no AI API keys, Credential Manager AI credentials,
-model-provider requests, or telemetry reporting.
+AI is optional. Local capture needs no key. To use AI, choose a provider and model in Settings, then check the selected material before sending. The provider receives authorized content and may charge you. Review the draft and verify each task before confirming.
 
-Markdown review packs are generated locally. Whether to give such a file to an external AI service,
-and how that service handles it, is your decision and is governed by that service's privacy terms.
-
-The current Beta has no production online update source enabled. An update section in Settings
-must not be understood as remote data synchronization.
+Windows Credential Manager stores your provider key locally. Testing a connection contacts the configured endpoint. During a review, you can opt into repeated manual sends within the same authorized scope for up to 30 minutes. Provider retention and fees depend on your provider. Keep exports private. A local MCP bridge can provide review data to connected tools. Only use tools you trust.
 
 ## Diagnostic reports
 
@@ -62,5 +54,5 @@ Those fields may be preserved unchanged for backup round trips and to avoid sile
   backup exists.
 - The security of independent backups and JSON exports depends on the location you choose and your
   operating-system permissions.
-- The current 1.0 Beta installer is not signed with Windows Authenticode. A stable public release
+- The current 1.1 Beta installer is not signed with Windows Authenticode. A stable public release
   should complete code signing first.
