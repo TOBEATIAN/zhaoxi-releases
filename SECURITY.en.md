@@ -2,8 +2,7 @@
 
 ## Supported version
 
-The current 1.1 Beta (application version `1.1.0-dev.12`, unsigned prerelease). Earlier experimental
-versions are not supported.
+Windows and Android 1.2.0. Report the platform and exact version.
 
 ## Private reporting
 

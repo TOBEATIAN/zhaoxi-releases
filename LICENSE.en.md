@@ -1,7 +1,7 @@
 # Zhaoxi Software License
 
-Version: 1.1 Beta (application version `1.1.0-dev.12`)
-Effective date: December 27, 2026
+Version: 1.2 (application version `1.2.0`)
+Effective date: Date of public release of version 1.2.0
 Copyright owner and publisher: TOBEATIAN ("Publisher", "we", or "us")
 
 Please read this License before using Zhaoxi. By downloading, installing, running, or using the
@@ -9,7 +9,7 @@ software, you agree to be bound by this License. If you do not agree, do not ins
 
 ## 1. Subject of the License
 
-"Zhaoxi" means the Windows software, installers, portable packages, accompanying documentation,
+"Zhaoxi" means the Windows and Android software, installers, portable packages, accompanying documentation,
 icons, and other brand resources made available by the Publisher through the official GitHub
 Releases repository. The source-code repository remains private. This License grants only a
 limited right to use the official public binaries and documentation. It grants no source-code
@@ -19,15 +19,12 @@ rights and transfers no intellectual property.
 
 Subject to this License, the Publisher grants you a limited, revocable, nonexclusive,
 nontransferable, and nonsublicensable license to install and run unmodified official Zhaoxi
-binaries on Windows devices that you own or lawfully control, solely for personal,
+binaries on Windows and Android devices that you own or lawfully control, solely for personal,
 non-commercial purposes.
 
-## 3. Beta status and price
+## 3. Price
 
-The current 1.1 Beta is provided free of charge during its testing phase. Beta releases may
-contain defects, incomplete features, data-compatibility changes, or unsigned installers. The
-Publisher does not promise that the software will remain free or that maintenance, updates, or
-technical support will be provided for any fixed period.
+Version 1.2.0 is free for personal, non-commercial use on Windows and Android. The Publisher may change pricing and terms for future versions. This does not change the grant for this version. Third-party services, including AI providers, may charge separately.
 
 ## 4. Restrictions
 
@@ -58,8 +55,8 @@ stated. All other rights are reserved.
 ## 6. User data and backups
 
 You retain rights in the data you enter and export. Zhaoxi processes data locally by default and
-provides no account, cloud sync, or automatic upload. You are responsible for exporting JSON and
-keeping independent-drive backups. You understand that Beta software may contain defects and that
+requires no account. Optional LAN sync, GitHub checks and AI requests use the network as described in the privacy notice. You are responsible for exporting JSON and
+keeping independent-drive backups. You understand that software may contain defects and that
 data without backups may be lost due to device failure, storage damage, cleanup of application
 data, or software defects.
 
@@ -72,10 +69,7 @@ corresponding component.
 
 ## 8. Updates and support
 
-The current Beta is updated by manual download. The Publisher does not promise an automatic update
-service. The Publisher may decide whether to provide patches or new releases and may change or
-discontinue the Beta. Export JSON and keep independent-drive backups before installing a new
-version.
+Optional checks use GitHub. Users download and install releases manually. Keep an independent backup before installing. Support and updates are not guaranteed for a fixed period.
 
 ## 9. Disclaimer
 
@@ -103,7 +97,7 @@ because the license ends.
 
 ## 12. Changes to this License
 
-The Publisher may update this License with a new Beta release. Updated terms take effect when the
+The Publisher may update this License with a new release. Updated terms take effect when the
 corresponding version is released. Continued use of that version constitutes acceptance of the
 updated terms. Material changes affecting rights or fees will be identified in the release notes.
 

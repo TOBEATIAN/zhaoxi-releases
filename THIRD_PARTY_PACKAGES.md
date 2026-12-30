@@ -1,6 +1,7 @@
 # Third-Party Package Inventory / 第三方组件完整清单
 
-Generated: 2026-12-14  
+Generated: 2026-12-30
+
 Source: `src-tauri/Cargo.lock` via `cargo metadata --offline --locked --filter-platform x86_64-pc-windows-msvc`  
 Packages: 291 (excludes Zhaoxi itself)
 

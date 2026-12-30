@@ -1,29 +1,14 @@
-# Zhaoxi 1.1 Beta User Guide
+# Upgrade and recovery
 
-Version: 1.1 Beta (application version `1.1.0-dev.12`)
-Updated: December 27, 2026
+1. From Windows 1.1 Beta, export JSON and keep an independent backup. Exit the old app and install under the same account. Verify your latest review, pending actions and goals. Do not reimport when records already appear.
+2. Android QA and public builds use separate profiles. In QA, open Settings → Data and backup and export an encrypted file. Use at least 12 characters and store the passphrase separately. In the new app, select Migrate from backup and unlock it. Verify counts and dates. Confirming replaces existing data. Keep QA until you have reopened the new app and checked records. Configure model credentials separately.
+3. After a failed upgrade, keep a separate copy of the current state and close the app. If necessary, reinstall the prior build and restore a backup exported by that build. Do not load newer data into an old app. Keep the newer copy for when you upgrade again.
+4. GitHub checks are optional. Review file hashes and installation prompts. Read the [walkthrough](RELEASE_NOTES_1.2.en.md) for examples and sync instructions.
 
-## 1. Purpose
 
-Zhaoxi is a local-first personal review tool for Windows. It turns one event from your day into:
+## Windows reference
 
-> Facts → Gap → Controllable causes → Action for tomorrow → Verification with next-day evidence
-
-It is intended for personal study, creative work, independent projects, and self-management. It
-does not replace team collaboration, professional analysis, or medical, psychological, legal,
-investment, security, or other professional advice.
-
-## 2. Before you begin
-
-- Windows 10/11 x64 is supported. The installer includes the WebView2 offline runtime.
-- This is an unsigned 1.1 Beta. Windows may show an "Unknown publisher" warning or SmartScreen.
-  Download only from the official GitHub Releases page and verify the SHA-256 checksum.
-- Data remains on your computer by default and is not uploaded to a cloud.
-- Without independent backups or manual exports, storage failure or cleanup of application data may
-  cause irreversible loss.
-- AI is optional. Local capture needs no key. To use AI, choose a provider and model in Settings, then check the selected material before sending. The provider receives authorized content and may charge you. Review the draft and verify each task before confirming.
-- The Beta is currently free for personal, non-commercial use only. Commercial use and redistribution
-  are not permitted. See the Software License.
+The following sections describe Windows. Mobile file management and reminders depend on the phone. See the transfer steps above.
 
 ## 3. First use
 
@@ -65,14 +50,7 @@ deep review.
 
 ## 6. Rules
 
-Rules can be created from review causes or entered manually.
-
-- **Save as candidate** prepares a rule for later testing.
-- **Save and start trial** asks for supporting or contrary evidence in a due deep review.
-- Changing the wording of a rule under trial or already verified returns it to candidate and clears
-  its current verification counts.
-- Changing only the context note does not reset verification.
-- A rule with verification evidence cannot be hard-deleted; retire it to preserve its history.
+Review a trial after seven days. Evidence from two dates alone does not confirm a rule. Review counterexamples and the latest experiment, then record your decision.
 
 ## 7. Look-back, weekly view, and long-range view
 
@@ -145,7 +123,7 @@ Recommended minimum:
 
 ### Windows shows an unknown publisher or SmartScreen
 
-The Beta is not Authenticode-signed. First verify the download source and `SHA256SUMS.txt`. If you
+The Windows 1.2.0 build is not Authenticode-signed. First verify the download source and `SHA256SUMS.txt`. If you
 do not accept the risk of unsigned software, do not install it and wait for a signed release.
 
 ### Saving fails
@@ -172,11 +150,3 @@ reminders stop after Zhaoxi exits completely.
 
 Export JSON and verify the independent-drive backup is readable. Uninstalling the program is not a
 backup. Keep a recoverable JSON file before reinstalling.
-
-## 13. Current limitations
-
-- No accounts, cloud sync, mobile app, collaboration, or cross-device recovery.
-- Review attachments, audio, and image uploads are not implemented.
-- Review AI suggestions before saving.
-- This Beta is unsigned; automatic updates and automatic rollback are not enabled.
-- Automated testing and internal acceptance do not replace real use. Beta issues may still exist.

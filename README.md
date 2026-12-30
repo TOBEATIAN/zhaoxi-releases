@@ -1,83 +1,37 @@
-# 朝夕 Zhaoxi
+# 朝夕 1.2
 
-简体中文 | [English](README.en.md)
+[中文](README.md) · [English](README.en.md)
 
-> 一万年太久，只争朝夕。
+白天记下一件事，晚上找出可以验证的办法，明天试一次，一周后再看证据。手机和电脑都能独立完成复盘，也能在可信局域网同步。
 
-朝夕是一款 Windows 本地优先的个人复盘工具。它把今天发生的一件事转成明天可执行、可验收、
-可回看的行动，并在后续事实中检验判断是否真的发生改变。
+Windows 和 Android 双端均供个人非商业免费使用。未来版本的收费与许可条件可能调整。
 
-## 当前发布状态
+[Windows x64](https://github.com/TOBEATIAN/zhaoxi-releases/releases/download/v1.2.0/Zhaoxi_1.2.0_x64-setup.exe) · [Android](https://github.com/TOBEATIAN/zhaoxi-releases/releases/download/v1.2.0/Zhaoxi_1.2.0_Android.apk) · [SHA-256](https://github.com/TOBEATIAN/zhaoxi-releases/releases/download/v1.2.0/SHA256SUMS.txt)
 
-- 渠道：**1.1 Beta，未签名预发布版**
-- 应用内版本：`1.1.0-dev.12`
-- 数据契约：schema v3
-- 平台：Windows 10/11 x64
-- 状态：测试与反馈阶段，不是已签名的稳定正式版
+[详细介绍](RELEASE_NOTES_1.2.md) · [使用与迁移](USER_GUIDE.md) · [隐私](PRIVACY.md) · [许可](LICENSE.md) · [已知限制](KNOWN_LIMITATIONS.md) · [安全反馈](SECURITY.md)
 
-1.1 Beta 安装器未使用 Windows Authenticode 签名，Windows 可能显示“未知发布者”或
-SmartScreen 提示。请只从本仓库的 Releases 页面下载，并核对 `SHA256SUMS.txt`。
+Windows 安装包和便携版未签名，请在安装前核对 SHA-256。
 
-## 下载
+Android · cn.tobeatian.zhaoxi · SHA-256 (certificate)
 
-[下载 1.1 测试版](https://github.com/TOBEATIAN/zhaoxi-releases/releases/tag/v1.1.0-beta.1) · [新版发布说明](RELEASE_NOTES_1.1_BETA.md)
+`20f3a32b10ecbca4d95c3020be1813b413589980e1bb6e066496bec74e7e7d8a`
 
-- `Zhaoxi_1.1_Beta_x64-setup_unsigned.exe`：当前用户安装器，内置 WebView2 离线运行时；
-- `Zhaoxi_1.1_Beta_portable_unsigned.zip`：无 PDB 的便携包；
-- `SHA256SUMS.txt`：Release 资产的 SHA-256 校验值。
 
-不要从第三方网盘、群文件、重打包站点或非官方镜像下载。安装或升级前请先导出 JSON 并保留
-独立磁盘备份。
+## 先看一个例子
 
-## 主要功能
+周一晚上，你写下「看例题时都懂，自己做却卡在第一步」。当晚先把卡住的位置说清楚，再给明天留一个能验证的方法。
 
-- 临时记录、三分钟起步和主动休息；
-- 五步深度复盘：事实、差距、原因、行动、收尾；
-- 未达、达到、超出三种结果方向；
-- 行动开始、暂停、继续、范围调整、延后、完成与次日验收；
-- 回望、周望、远望、守则和月/季/年周期目标；
-- JSON 导入导出、应用内快照和独立磁盘备份；
-- 单次复盘、周望与周期报告的本地 Markdown 审查包；
-- 简体中文与 English 界面。
+| 你在朝夕里做的事 | 示例 |
+| --- | --- |
+| 记下事实 | 合上书后没写出已知条件，二十分钟后仍停在原地。 |
+| 提炼守则 | 遇到卡点，先写清已知条件、目标和具体障碍。找到一个可行解法后，合上资料独立重做。 |
+| 安排下一步 | 明晚选一道同类题，独立写出第一步，并说明为什么这么做。 |
+| 回来验收 | 能重做原题，却不会换条件。保留这个反例，下一次增加一道变式题。 |
+| 再作判断 | 一周后看原始记录。哪些情境有用，哪些还不行，下一轮要改什么？ |
 
-## 可选 AI 复盘
+同样的方法也适合工作中的重复返工、沟通失误和生活里的拖延。先选一件具体的事，试一条能观察结果的守则就够了。
 
-AI 功能可选。本机记录无需密钥。使用时在设置中选择服务商和模型，发送前核对地址与资料范围。获准内容会发送给所选服务商，可能产生费用。完成复盘前请核对草稿及每条行动。
 
-## 数据与隐私
+## 下载与反馈
 
-复盘、临时记录、行动、守则、目标和诊断信息默认只保存在本机，不上传云端。独立磁盘备份只写入
-用户选择的目录；JSON、Markdown 和诊断报告均由用户手动导出。
-
-## 许可摘要
-
-朝夕 1.1 Beta 暂免费提供，仅授权个人、非商业目的使用。当前不授权商业使用，也不允许向
-第三方再分发、出售、镜像、转交或发布安装器、二进制或修改版。完整条款以
-[软件许可协议](LICENSE.md)为准。
-
-## 文档
-
-- [软件许可协议](LICENSE.md) / [License (English)](LICENSE.en.md)
-- [隐私说明](PRIVACY.md) / [Privacy Notice (English)](PRIVACY.en.md)
-- [用户指南](USER_GUIDE.md) / [User Guide (English)](USER_GUIDE.en.md)
-- [已知限制](KNOWN_LIMITATIONS.md) / [Known Limitations (English)](KNOWN_LIMITATIONS.en.md)
-- [安全问题报告](SECURITY.md) / [Security Policy (English)](SECURITY.en.md)
-- [1.1 Beta 发布说明](RELEASE_NOTES_1.1_BETA.md) / [Release Notes (English)](RELEASE_NOTES_1.1_BETA.en.md)
-- [1.0 Beta 发布说明](RELEASE_NOTES_1.0_BETA.md) / [Release Notes (English)](RELEASE_NOTES_1.0_BETA.en.md)
-- [第三方组件声明](THIRD_PARTY_NOTICES.md) / [Third-Party Notices (English)](THIRD_PARTY_NOTICES.en.md)
-- [第三方组件完整清单](THIRD_PARTY_PACKAGES.md)（291 个包，许可证正文见 `LICENSES/`）
-
-## 系统要求
-
-- Windows 10/11 x64；
-- 安装器内置 WebView2 离线运行时；
-- 建议把独立磁盘备份放在非系统盘，并定期保留手动 JSON 导出。
-
-## 反馈与安全
-
-- 功能问题和安装问题请通过本仓库 Issues 反馈。
-- 安全问题请使用 GitHub 私密漏洞报告，不要在公开 Issue 中披露。
-- 公开粘贴日志前请先移除复盘正文、行动、路径、用户名、令牌和其他个人信息。
-- 不要公开上传完整备份 JSON。
-
-源码仓库保持私有；本仓库只发布公开二进制、用户文档、许可证和校验文件。
+[Windows portable ZIP](https://github.com/TOBEATIAN/zhaoxi-releases/releases/download/v1.2.0/Zhaoxi_1.2.0_portable.zip) · [GitHub Releases](https://github.com/TOBEATIAN/zhaoxi-releases/releases) · [Issues](https://github.com/TOBEATIAN/zhaoxi-releases/issues)
